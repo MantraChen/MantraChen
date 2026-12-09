@@ -1,53 +1,32 @@
-<div align="center">
-
-# Howie Sun
+### Hi! I'm Howie Sun
 
 **Independent Researcher**
 
-*Systems Programming · Kernel Security · Algorithms*
+Systems Programming · Kernel Security · Algorithms
 
-[![GitHub](https://img.shields.io/badge/MantraChen-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MantraChen)
-[![Email](https://img.shields.io/badge/Mantra126zhe%40Gmail.com-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:Mantra126zhe@Gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=MantraChen&style=flat-square&color=red)
+<a href="https://github.com/MantraChen"><img src="https://img.shields.io/badge/GitHub-MantraChen-30363d?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="mailto:Mantra126zhe@Gmail.com"><img src="https://img.shields.io/badge/Email-Contact-30363d?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 
-</div>
+I explore systems under concurrency, resource constraints, and adversarial conditions, focusing on correctness, performance, and security.
 
----
+### Research Interests
 
-> I study how systems behave under concurrency, resource constraints, and adversarial conditions.
+- **Systems** — Concurrency, memory models, memory reclamation.
+- **Security** — Kernel internals, isolation, runtime integrity.
+- **Algorithms** — Graph algorithms, combinatorial optimization.
 
-## Research & Engineering
+### GitHub Statistics
 
-**Systems & Concurrency**  
-Concurrent data structures, memory ordering, and safe memory reclamation. Exploring how cache behavior and memory layout shape practical performance.
+<img src="https://github-stats-extended.vercel.app/api?username=MantraChen&amp;show_icons=true&amp;include_all_commits=true&amp;hide=issues,contribs&amp;hide_rank=true&amp;hide_title=true&amp;hide_border=true&amp;card_width=420&amp;theme=transparent" width="420" alt="GitHub Statistics">
 
-**Kernel Security**  
-Kernel attack surfaces, object lifecycles, and isolation boundaries. Understanding exploitation mechanisms and strengthening systems through sandboxing and integrity monitoring.
+### Background
 
-**Adversarial Systems & Anti-Cheat**  
-Runtime integrity, behavioral detection, and hypervisor-assisted introspection. Examining the trade-offs between detection accuracy, performance, and resistance to evasion.
+Competitive Programming · ICPC · CCPC · CCF-CSP
 
-**Algorithms & Data Structures**  
-Graph algorithms, combinatorial optimization, and cache-conscious design. Connecting algorithmic reasoning with the constraints of real systems.
+### Philosophy
 
-## Competitive Programming
-
-| Competition | Distinction |
-|:---|:---|
-| NOI | Medalist |
-| ICPC / CCPC | Regional Medalist |
-| Provincial competitions | Multiple First Prizes |
-
-## Engineering Philosophy
-
-**Clear invariants. Measured performance. Reproducible results.**
-
-I value designs that make correctness easier to reason about, and evidence that supports performance and security claims.
+*Correctness by design. Performance by measurement. Results by reproducibility.*
 
 ---
 
-<div align="center">
-
-*Open to technical discussions and research collaboration.*
-
-</div>
+Open to technical discussions and research collaboration.

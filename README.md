@@ -50,6 +50,4 @@ I value designs that make correctness easier to reason about, and evidence that 
 
 *Open to technical discussions and research collaboration.*
 
-[![Howie's GitHub stats](https://github-readme-stats.vercel.app/api?username=mantrachen)](https://github.com/anuraghazra/github-readme-stats)
-
 </div>

@@ -17,7 +17,16 @@ I explore systems under concurrency, resource constraints, and adversarial condi
 
 ### GitHub Statistics
 
-<img src="https://github-stats-extended.vercel.app/api?username=MantraChen&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;card_width=420&amp;theme=transparent" width="420" alt="GitHub Statistics">
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=MantraChen&show_icons=true&theme=github_dark&hide_border=true&count_private=true"
+    height="170em"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MantraChen&layout=compact&theme=github_dark&hide_border=true&hide=html,css,smarty"
+    height="170em"
+  />
+</div>
 
 ### Background
 

@@ -23,7 +23,7 @@ I explore systems under concurrency, resource constraints, and adversarial condi
     height="170em"
   />
   <img
-    src="https://github-readme-stats-zeta-one-95.vercel.app/api/top-langs/?username=MantraChen&layout=compact&theme=github_dark&hide_border=true&hide=html,css,smarty&langs_count=8"
+    src="https://github-readme-stats-zeta-one-95.vercel.app/api/top-langs/?username=MantraChen&layout=compact&theme=github_dark&hide_border=true&hide=html,css,smarty&langs_count=6"
     height="170em"
   />
 </div>

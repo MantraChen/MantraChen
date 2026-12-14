@@ -19,11 +19,11 @@ I explore systems under concurrency, resource constraints, and adversarial condi
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=MantraChen&show_icons=true&theme=github_dark&hide_border=true&count_private=true"
+    src="https://github-readme-stats-zeta-one-95.vercel.app/api?username=MantraChen&show_icons=true&theme=github_dark&hide_border=true&count_private=true"
     height="170em"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MantraChen&layout=compact&theme=github_dark&hide_border=true&hide=html,css,smarty"
+    src="https://github-readme-stats-zeta-one-95.vercel.app/api/top-langs/?username=MantraChen&layout=compact&theme=github_dark&hide_border=true&hide=html,css,smarty"
     height="170em"
   />
 </div>
